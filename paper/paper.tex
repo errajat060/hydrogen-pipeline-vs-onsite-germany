@@ -1,0 +1,95 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
+\usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={Pipeline or on-site electrolysis? Hydrogen for a 100 MW consumer in south-west Germany},pdfauthor={Rajat Kumar}}\urlstyle{same}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true}
+\emergencystretch=1.5em
+\title{Pipeline or on-site electrolysis? Hydrogen for a 100~MW consumer in south-west Germany}
+\author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany}\\27 December 2026}}
+\begin{document}\maketitle
+\begin{abstract}A linear investment model compares two ways to supply a constant 100 MW of hydrogen in south-west Germany: electrolysis on site, or electrolysis in the north-east with transport by pipeline. With wind and solar power only, the pipeline route costs 5.34 EUR/kg and 5.49 EUR/kg with the German core network fee, against 9.40 EUR/kg on site. Most of the gap comes from storage: with salt caverns on site the cost would be 6.30 EUR/kg. If power can be bought at 2025 day-ahead prices, the gap shrinks to 0.55 EUR/kg.\end{abstract}
+\begin{IEEEkeywords}hydrogen network, electrolyzer siting, investment model, linear programming, seasonal storage\end{IEEEkeywords}
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent working paper, not peer reviewed. The question comes from the public list of thesis topics at BTU Cottbus-Senftenberg. The paper is not a publication of the university, and the chairs named here have not reviewed it.}\endgroup
+
+\section{Introduction}
+The Chair of Energy Economics at BTU Cottbus-Senftenberg asks which role electrolyzers will play in the German hydrogen system once the core network exists, and what on-site production costs compared with pipeline supply \cite{btuel,btuee}. This paper answers a small version of that question for one consumer: 100 MW of hydrogen (lower heating value) in every hour of the year, located in the control area of TransnetBW in the south-west.
+\section{Related Work}
+Neumann et al. \cite{neumann} find that a European hydrogen network that connects good renewable sites with demand and cavern storage lowers system cost. K\"uhl et al. \cite{kuehl} rank electrolyzer sites in Germany with geographic data. Senk et al. \cite{senk} project the cost of on-site hydrogen supply for a German industrial consumer until 2045.
+
+Work from the BTU chair of Prof. M\"usgens frames the topic: Genge et al. \cite{genge} compare domestic production and imports for 72 chemical sites in Europe, Genge and M\"usgens \cite{ammonia} study ammonia supply chains and find gaseous hydrogen to be the cheapest import option for Europe, Bernecker et al. \cite{bernecker} plan the European power system against long periods with little wind and sun, and Antweiler and M\"usgens \cite{antweiler} explain electricity prices in a system of renewables and storage. This paper borrows their questions, not their models or data.
+\section{Method}
+There are two regions, north-east (N, control area of 50Hertz) and south-west (S, TransnetBW). In each region the model chooses the capacity $x$ of wind, PV, battery, electrolyzer and hydrogen storage, plus the pipeline from N to S. It minimizes yearly cost
+\begin{equation} \min \sum_{r,c} k_{r,c}\, x_{r,c} + k_\mathrm{pipe} F + \sum_{r,t} \pi_t\, g_{r,t}\, \Delta t \end{equation}
+subject to the power balance \begin{equation} e + c - d \le a^\mathrm{wind} x^\mathrm{wind} + a^\mathrm{pv} x^\mathrm{pv} + g \end{equation} (surplus can be switched off) and the hydrogen balances
+\begin{align} h_{N,t} &= h_{N,t-1} + \Delta t\,(\eta\, e_{N,t} - f_t), \\ h_{S,t} &= h_{S,t-1} + \Delta t\,(\eta\, e_{S,t} + f_t - D). \end{align}
+All flows and storage levels are limited by the chosen capacities, and storage ends the year as it began. The year 2025 is modelled in 2920 steps of three hours. Hourly wind and PV generation of the two control areas \cite{smard} gives the shape of the profiles. They are scaled to the full-load hours in Table~I; capping at rated power lowers wind slightly to 2959 and 2096 hours. Costs become yearly payments at 7 \% interest.
+\begin{table*}[t]\centering\caption{Inputs of the investment model}\footnotesize\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lll}\toprule
+Input & Value & Origin \\ \midrule
+Onshore wind & 1383 EUR/kW, 30 years & \cite{techdata} \\
+PV & 483 EUR/kW, 40 years & \cite{techdata} \\
+Electrolyzer & 1886 EUR/kW, 62.2 \% (LHV), 25 years & \cite{techdata} \\
+Battery & 190 EUR/kWh and 214 EUR/kW & \cite{techdata} \\
+Salt cavern (only N) & 2.67 EUR/kWh, 100 years & \cite{techdata} \\
+Steel tank (S) & 17.0 EUR/kWh, 20 years & \cite{techdata} \\
+Pipeline & 382 EUR/(MW km), 500 km & \cite{techdata}; length assumed \\
+Network fee & 25 EUR/(kWh/h) and year & \cite{bnetza}, paid for entry and exit \\
+Wind, full-load hours N / S & 3000 / 2100 & assumed, range 1800 to 3200 in \cite{ise} \\
+PV, full-load hours N / S & 1000 / 1080 & assumed \\
+Grid power & day-ahead price, no levies & \cite{smard}; assumption \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table*}
+
+\section{Results and Discussion}
+\begin{table*}[t]\centering\caption{Hydrogen cost and capacities of all cases}\footnotesize\begin{adjustbox}{max width=\textwidth}\begin{tabular}{p{6.2cm}rrrrr}\toprule
+Case & EUR/kg & wind, MW & PV, MW & electrolyzer, MW & H\textsubscript{2} store, GWh \\ \midrule
+North-east, own 500 km pipeline & 5.34 & 407 & 429 & 245 & 39.5 \\
+North-east, network fee for entry and exit & 5.49 & 407 & 429 & 245 & 39.5 \\
+On site, tanks & 9.40 & 607 & 589 & 243 & 42.8 \\
+On site, if caverns were available & 6.30 & 496 & 552 & 277 & 52.3 \\
+On site, if wind and sun were as in the north-east & 6.67 & 532 & 551 & 270 & 8.5 \\
+North-east, tanks instead of caverns & 6.75 & 532 & 551 & 270 & 8.5 \\
+On site, grid power allowed & 5.68 & 261 & 310 & 193 & 1.2 \\
+Free choice of site, network fee, grid power allowed & 5.13 & 379 & 0 & 227 & 10.2 \\
+Network fee, electrolyzer 42 \% cheaper & 4.54 & 374 & 439 & 264 & 41.3 \\
+On site, electrolyzer 42 \% cheaper & 8.47 & 588 & 544 & 249 & 44.6 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table*}
+
+Table~II and Fig.~1 show all cases.
+
+\subsection{Why the pipeline wins}
+Supply from the north-east costs 4.05 EUR/kg less than production on site. The control cases show where this comes from. With caverns on site, the on-site cost falls by 3.09 EUR/kg. With the better wind of the north-east but steel tanks, it falls by 2.72 EUR/kg. The two effects overlap, because better wind also needs less storage. The transport itself adds 0.08 EUR/kg in a large shared pipe, or 0.22 EUR/kg at the regulated fee.
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../figures/fig1_costs.png}\caption{Cost by component.}\end{figure}
+
+\subsection{Storage is seasonal}
+The north-east plan keeps 39 GWh in a cavern, about 16 days of demand. The on-site plan needs 43 GWh in steel tanks, which makes up 3.16 EUR/kg of its cost (Fig.~2). Batteries are not built in either case.
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../figures/fig2_storage.png}\caption{Stored hydrogen over the year.}\end{figure}
+
+\subsection{Grid power changes the picture}
+If the electrolyzer may also buy power at the day-ahead price, on-site hydrogen falls to 5.68 EUR/kg and the storage shrinks to 1.2 GWh. The network route still costs 0.55 EUR/kg less. Grid power is not automatically renewable, and grid fees or levies would raise both values. For electrolyzers the result means this: when hydrogen has to follow local wind and sun, they belong next to wind and caverns. When they can use the grid, on-site plants come close.
+\section{Verification}
+The GAMS demo licence is limited in size, so GAMS and Python were compared on the same model with 73 five-day steps. Both give 4.63933 EUR/kg for the pipeline case and 8.48984 EUR/kg on site. MATLAB reads the full Python solution, recomputes all balances, limits and costs, and finds the same hydrogen cost with a largest violation of 0.1 MWh, which comes from rounding in the exported file. A run with six-hour steps gives 5.25 instead of 5.34 EUR/kg for the pipeline case, so finer steps may raise the cost a little further. The tests in the repository repeat these comparisons.
+\section{Limitations}
+One weather year, one consumer and perfect foresight make the result optimistic for all cases. The pipeline cost per MW is that of a very large pipe; a separate 100 MW pipe would cost far more, which is why the network fee case is the more realistic one. Compression, cavern cushion gas, connection pipes, land limits, offshore wind and balancing markets are left out. The assumed wind yields matter: with equal wind and caverns in both regions there would be no reason to transport hydrogen.
+\section{Conclusion}
+Without grid power, electrolyzers belong next to good wind sites and salt caverns, and the core network is a cheap way to bring the hydrogen to the south-west. Storage explains more of the cost gap than transport. With grid power the location matters much less, and the decision then depends on grid fees and on the rules for renewable hydrogen.
+\section*{Code and Data}
+All code, input data and results are in the repository named above under the MIT licence. Software: Python 3 with NumPy, SciPy (HiGHS solver), pandas and Matplotlib; MATLAB R2026b; GAMS 55 with a demo licence. Electricity data: Bundesnetzagentur, SMARD.de, CC BY 4.0.
+\begin{thebibliography}{99}
+\bibitem{btuel} BTU Cottbus-Senftenberg, Chair of Energy Economics. Hydrogen Infrastructure in Germany: What is the Role of Electrolyzers in the Future? Topic description. [Online]. Available: \url{https://www-docs.b-tu.de/fg-energiewirtschaft/public/Abschlussarbeiten/Ausschreibung_DE_Elektrolyseure_EN_final.pdf}
+\bibitem{btuee} BTU Cottbus-Senftenberg, Chair of Energy Economics (2026). Topics for theses, page dated 12.10.2026. [Online]. Available: \url{https://www.b-tu.de/energiewirtschaft/lehre/abschlussarbeiten}
+\bibitem{neumann} F. Neumann, E. Zeyen, M. Victoria, and T. Brown, ``The potential role of a hydrogen network in Europe,'' \textit{Joule}, vol. 7, pp. 1793--1817, 2023, doi: \href{https://doi.org/10.1016/j.joule.2023.06.016}{\nolinkurl{10.1016/j.joule.2023.06.016}}.
+\bibitem{kuehl} P. Kühl, C. Nenoff, L. Weber, J. Höflinger, and S. Rönsch, ``GIS-based multi-criteria site analysis of electrolyzer systems for the production of green hydrogen in Germany,'' \textit{International Journal of Hydrogen Energy}, vol. 229, Art. no. 154470, 2026, doi: \href{https://doi.org/10.1016/j.ijhydene.2026.154470}{\nolinkurl{10.1016/j.ijhydene.2026.154470}}.
+\bibitem{senk} M.-K. Senk, H. Jorschick, M. Schmid, M. Apitzsch-Delavault, and M. Schmidt, ``Projected levelized cost of hydrogen for on-site supply technologies in Germany,'' \textit{International Journal of Hydrogen Energy}, vol. 256, Art. no. 156089, 2026, doi: \href{https://doi.org/10.1016/j.ijhydene.2026.156089}{\nolinkurl{10.1016/j.ijhydene.2026.156089}}.
+\bibitem{genge} L. Genge, M. Neuwirth, K. Al-Dabbas, T. Fleiter, and F. Müsgens, ``Optimising green value chains for the chemical industry in Europe,'' \textit{International Journal of Hydrogen Energy}, vol. 199, Art. no. 152689, 2026, doi: \href{https://doi.org/10.1016/j.ijhydene.2025.152689}{\nolinkurl{10.1016/j.ijhydene.2025.152689}}.
+\bibitem{ammonia} L. Genge and F. Müsgens, ``Green ammonia: A techno-economic supply chain optimization,'' \textit{Journal of Cleaner Production}, vol. 566, Art. no. 148592, 2026, doi: \href{https://doi.org/10.1016/j.jclepro.2026.148592}{\nolinkurl{10.1016/j.jclepro.2026.148592}}.
+\bibitem{bernecker} M. Bernecker, S. Sgarciu, X. Kan, M. Anvari, I. Riepin, and F. Müsgens, ``Adaptive robust optimization for European electricity system planning considering regional Dunkelflaute events,'' \textit{Applied Energy}, vol. 412, Art. no. 127671, 2026, doi: \href{https://doi.org/10.1016/j.apenergy.2026.127671}{\nolinkurl{10.1016/j.apenergy.2026.127671}}.
+\bibitem{antweiler} W. Antweiler and F. Muesgens, ``The new merit order: The viability of energy-only electricity markets with only intermittent renewable energy sources and grid-scale storage,'' \textit{Energy Economics}, vol. 145, Art. no. 108439, 2025, doi: \href{https://doi.org/10.1016/j.eneco.2025.108439}{\nolinkurl{10.1016/j.eneco.2025.108439}}.
+\bibitem{smard} Bundesnetzagentur, SMARD.de. Electricity market data 2025, licence CC BY 4.0. Downloaded 27.12.2026. [Online]. Available: \url{https://www.smard.de}
+\bibitem{techdata} PyPSA technology-data. Compilation of techno-economic assumptions, file costs\_2030.csv; original sources (mainly the Danish Energy Agency) are named per value. Accessed 27.12.2026. [Online]. Available: \url{https://github.com/PyPSA/technology-data}
+\bibitem{bnetza} Bundesnetzagentur (14.07.2025). Bundesnetzagentur legt Hochlaufentgelt für das Wasserstoff-Kernnetz fest. Press release. [Online]. Available: \url{https://www.bundesnetzagentur.de/1065986}
+\bibitem{ise} Kost, C. et al. (2024). Stromgestehungskosten Erneuerbare Energien. Fraunhofer ISE. [Online]. Available: \url{https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/DE2024_ISE_Studie_Stromgestehungskosten_Erneuerbare_Energien.pdf}
+\end{thebibliography}
+\clearpage\onecolumn\appendices
+\section{MATLAB Code}
+\lstinputlisting[language=Matlab]{../matlab/model.m}
+\section{GAMS Code}
+\lstinputlisting{../gams/model.gms}
+\end{document}
