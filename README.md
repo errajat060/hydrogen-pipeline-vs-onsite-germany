@@ -46,7 +46,21 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
-The [tests](tests) check that the programs agree.
+### Same question, same answer
+
+| Result | Python | MATLAB | GAMS | Excel |
+|---|---|---|---|---|
+| Pipeline plan, five-day steps, EUR/kg | 4.6393 | 4.6393 | 4.6393 |  |
+| On-site plan, five-day steps, EUR/kg | 8.4898 | 8.4898 | 8.4898 |  |
+| Pipeline plan, three-hour steps, EUR/kg | 5.34 | 5.34 |  | 5.34 |
+
+An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, and GitHub runs them on Linux, Windows and macOS.
+
+## Knowledge used in this project
+
+**Engineering and economics:** energy system modelling, investment planning, linear programming, numerical methods, power market and weather data, hydrogen infrastructure.
+
+**Software:** Python, NumPy, SciPy, pandas, Matplotlib, Jupyter, MATLAB, GAMS, Excel, LaTeX, Git and GitHub Actions.
 
 ## Data
 
