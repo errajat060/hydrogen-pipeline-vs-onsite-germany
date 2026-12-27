@@ -19,7 +19,7 @@
 
 Binder needs no account; the first start can take a few minutes. Colab needs a Google account.
 
-[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md) · [Slides on all five studies](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/overview.pptx)
+[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [All results in Excel](results/all_results.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md) · [Slides on all five studies](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/overview.pptx)
 
 ![Animation of the main result](figures/animation.gif)
 
@@ -43,6 +43,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 - Wind and solar only: 5.49 EUR/kg from the north-east with the network fee, 9.40 EUR/kg on site
 - Cheap cavern storage is the largest single reason: caverns on site would cut the cost to 6.30 EUR/kg
 - With grid power the gap shrinks to 0.55 EUR/kg
+- One-hour instead of three-hour steps change the first two results by less than 0.04 EUR/kg
 
 ![Main result](figures/fig1_costs.png)
 
@@ -57,7 +58,12 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | GAMS 55 | [gams/model.gms](gams/model.gms) | optimization |
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | five pipeline prices as linear programs |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
+| Python and JavaScript (Plotly) | [python/reading_page.py](python/reading_page.py), [docs/index.html](docs/index.html) | animated reading page with sliders |
+| Excel | [results/all_results.xlsx](results/all_results.xlsx) | all result tables in one file |
+| VS Code | [.vscode/tasks.json](.vscode/tasks.json) | **Terminal > Run Task** starts Python, GAMS, MATLAB or the comparison |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |
+| Input values | [INPUTS.md](INPUTS.md) | every input with its source |
+| Run logs | [logs](logs) | what Python, GAMS and MATLAB printed in the last run |
 | Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
@@ -69,7 +75,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | On-site plan, five-day steps, EUR/kg | 8.4898 | 8.4898 | 8.4898 |  |
 | Pipeline plan, three-hour steps, EUR/kg | 5.34 | 5.34 |  | 5.34 |
 
-An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, and GitHub runs them on Linux, Windows and macOS.
+An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, GitHub runs them on Linux and Windows, and I ran them on a Mac.
 
 ## Knowledge used in this project
 
@@ -86,8 +92,11 @@ The CSV and JSON files in `results/` were produced by the programs in this repos
 ```bash
 pip install -r requirements.txt
 python python/run_cases.py    # about ten minutes
+python python/time_steps.py fee       # test of the time step, about three minutes
+python python/time_steps.py onsite
 python python/run_all.py
 python python/animate.py
+python python/reading_page.py
 python -m pytest tests
 ```
 
@@ -117,6 +126,7 @@ It is based on the public thesis topics of the Chair of Energy Economics at BTU 
 - PyPSA technology-data. Compilation of techno-economic assumptions, file costs_2030.csv; original sources (mainly the Danish Energy Agency) are named per value. Accessed 27.12.2026. https://github.com/PyPSA/technology-data
 - Bundesnetzagentur (14.07.2025). Bundesnetzagentur legt Hochlaufentgelt für das Wasserstoff-Kernnetz fest. Press release. https://www.bundesnetzagentur.de/1065986
 - OGE, "Hochlaufentgelt für das Wasserstoff-Kernnetz," 20.01.2026. https://oge.net/_Resources/Persistent/5/b/c/e/5bce91847ba36805d3d39c2b3652a51909eb4400/20260120_OGE_Hochlaufentgelt_Wasserstoff-Kernnetz_DE_final.pdf
+- ONTRAS Gastransport, "Hochlaufentgelt für das Wasserstoff-Kernnetz," fee for 2027. Accessed 27.12.2026. https://ontras.com/de/media/2230/download?attachment=
 - C. Kost et al., "Stromgestehungskosten Erneuerbare Energien," Fraunhofer ISE, 2024. https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/DE2024_ISE_Studie_Stromgestehungskosten_Erneuerbare_Energien.pdf
 - S. Mehrotra, "On the Implementation of a Primal-Dual Interior Point Method," *SIAM Journal on Optimization*, vol. 2, pp. 575–601, 1992, doi: 10.1137/0802028. https://doi.org/10.1137/0802028
 

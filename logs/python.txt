@@ -1,0 +1,4 @@
+Python 3.14.6, NumPy 2.4.6, SciPy 1.18.0, pandas 3.1.1, Matplotlib 3.11.0, run on 27.12.2026
+
+== run_all.py
+{'pipeline': 5.344, 'network_fee': 5.494, 'onsite': 9.396, 'onsite_windN': 6.674, 'onsite_cavern': 6.302, 'pipeline_tank': 6.75, 'grid_onsite': 5.685, 'grid_network': 5.132, 'onsite_cheap_el': 8.471, 'fee_cheap_el': 4.537} {'pipeline': {'windN': 1.987, 'pvN': 0.786, 'elN': 2.214, 'stoN': 0.281, 'pipe': 0.076}, 'onsite': {'windS': 2.961, 'pvS': 1.079, 'elS': 2.192, 'stoS': 3.165}, 'grid_onsite': {'windS': 1.272, 'pvS': 0.567, 'elS': 1.745, 'batpS': 0.007, 'bateS': 0.02, 'stoS': 0.086, 'grid': 1.987}, 'grid_network': {'windN': 1.849, 'elN': 2.045, 'stoN': 0.073, 'pipe': 0.225, 'grid': 0.941}}

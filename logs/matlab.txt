@@ -1,0 +1,18 @@
+MATLAB R2026b, run on 27.12.2026: matlab/model.m and matlab/explore.m
+
+== model.m
+    case_name     h2_balance_error_MWh    power_excess_MW    limit_excess    lcoh_matlab    lcoh_python
+    __________    ____________________    _______________    ____________    ___________    ___________
+
+    "pipeline"          0.099127              0.000834         0.015032        5.3442         5.3442   
+    "onsite"            0.098991             0.0008714         0.025081        9.3963         9.3963   
+
+== explore.m
+    factor     lcoh     onsite    iterations
+    ______    ______    ______    __________
+
+       1      4.6393    8.4898        27    
+       5      4.9418    8.4898        28    
+      10      5.3199    8.4898        28    
+      20      6.0761    8.4898        29    
+      40      7.5755    8.4898        32
