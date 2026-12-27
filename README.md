@@ -2,7 +2,9 @@
 
 **Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 
-[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md)
+[![Tests](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany/actions/workflows/tests.yml)
+
+[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md)
 
 ![Animation of the main result](figures/animation.gif)
 
@@ -18,6 +20,8 @@ A factory in south-west Germany needs hydrogen all year. It can make the hydroge
 Mostly storage. Steel tanks for the calm weeks cost far more than salt caverns, which the model has only in the north-east. With caverns on site the cost would fall from 9.40 to 6.30 EUR/kg.
 
 </details>
+
+Want to understand the calculation? The [lesson](LESSON.md) builds it up step by step.
 
 ## Results
 
@@ -39,6 +43,7 @@ Mostly storage. Steel tanks for the calm weeks cost far more than salt caverns, 
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | five pipeline prices as linear programs |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |
+| Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
 The [tests](tests) check that the programs agree.
