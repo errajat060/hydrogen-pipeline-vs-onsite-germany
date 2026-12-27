@@ -101,7 +101,8 @@ It is based on the public thesis topics of the Chair of Energy Economics at BTU 
 - Bundesnetzagentur, SMARD.de. Electricity market data 2025, licence CC BY 4.0. Downloaded 27.12.2026. https://www.smard.de
 - PyPSA technology-data. Compilation of techno-economic assumptions, file costs_2030.csv; original sources (mainly the Danish Energy Agency) are named per value. Accessed 27.12.2026. https://github.com/PyPSA/technology-data
 - Bundesnetzagentur (14.07.2025). Bundesnetzagentur legt Hochlaufentgelt für das Wasserstoff-Kernnetz fest. Press release. https://www.bundesnetzagentur.de/1065986
-- Kost, C. et al. (2024). Stromgestehungskosten Erneuerbare Energien. Fraunhofer ISE. https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/DE2024_ISE_Studie_Stromgestehungskosten_Erneuerbare_Energien.pdf
+- OGE, "Hochlaufentgelt für das Wasserstoff-Kernnetz," 20.01.2026. https://oge.net/_Resources/Persistent/5/b/c/e/5bce91847ba36805d3d39c2b3652a51909eb4400/20260120_OGE_Hochlaufentgelt_Wasserstoff-Kernnetz_DE_final.pdf
+- C. Kost et al., "Stromgestehungskosten Erneuerbare Energien," Fraunhofer ISE, 2024. https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/DE2024_ISE_Studie_Stromgestehungskosten_Erneuerbare_Energien.pdf
 - S. Mehrotra, "On the Implementation of a Primal-Dual Interior Point Method," *SIAM Journal on Optimization*, vol. 2, pp. 575–601, 1992, doi: 10.1137/0802028. https://doi.org/10.1137/0802028
 
 ## Limits
