@@ -1,7 +1,7 @@
 \documentclass[conference,a4paper]{IEEEtran}
 \usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
 \usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={Pipeline or on-site electrolysis? Hydrogen for a 100 MW consumer in south-west Germany},pdfauthor={Rajat Kumar}}\urlstyle{same}
-\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true,showstringspaces=false}
 \emergencystretch=1.5em
 \title{Pipeline or on-site electrolysis? Hydrogen for a 100~MW consumer in south-west Germany}
 \author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany}\\27 December 2026}}
@@ -64,8 +64,12 @@ The north-east plan keeps 39 GWh in a cavern, about 16 days of demand. The on-si
 
 \subsection{Grid power changes the picture}
 If the electrolyzer may also buy power at the day-ahead price, on-site hydrogen falls to 5.68 EUR/kg and the storage shrinks to 1.2 GWh. The network route still costs 0.55 EUR/kg less. Grid power is not automatically renewable, and grid fees or levies would raise both values. For electrolyzers the result means this: when hydrogen has to follow local wind and sun, they belong next to wind and caverns. When they can use the grid, on-site plants come close.
+
+\subsection{How expensive may the pipeline be?}
+The base case takes a share of a large pipe. A small dedicated pipe costs more per unit of capacity, so the pipeline cost was multiplied by up to 40. In the reduced model with five-day steps the hydrogen cost rises from 4.64 to 5.32 EUR/kg at ten times the cost and to 7.58 EUR/kg at 40 times, still below 8.49 EUR/kg on site. At the highest factor the pipe shrinks to 82 MW and local electrolysis fills the gap. Five-day steps hide short-term storage, so the factors show the order of magnitude only.
+
 \section{Verification}
-The GAMS demo licence is limited in size, so GAMS and Python were compared on the same model with 73 five-day steps. Both give 4.63933 EUR/kg for the pipeline case and 8.48984 EUR/kg on site. MATLAB reads the full Python solution, recomputes all balances, limits and costs, and finds the same hydrogen cost with a largest violation of 0.1 MWh, which comes from rounding in the exported file. A run with six-hour steps gives 5.25 instead of 5.34 EUR/kg for the pipeline case, so finer steps may raise the cost a little further. The tests in the repository repeat these comparisons.
+The GAMS demo licence is limited in size, so GAMS and Python were compared on the same model with 73 five-day steps. Both give 4.63933 EUR/kg for the pipeline case and 8.48984 EUR/kg on site. MATLAB reads the full Python solution, recomputes all balances, limits and costs, and finds the same hydrogen cost with a largest violation of 0.1 MWh, which comes from rounding in the exported file. A run with six-hour steps gives 5.25 instead of 5.34 EUR/kg for the pipeline case, so finer steps may raise the cost a little further. The reduced model was also written completely in MATLAB and solved with a purpose-written primal-dual interior point method after Mehrotra \cite{mehrotra}, without an optimization toolbox. It reproduces the GAMS cost for all five pipeline prices within $10^{-4}$ EUR/kg. The tests in the repository repeat these comparisons.
 \section{Limitations}
 One weather year, one consumer and perfect foresight make the result optimistic for all cases. The pipeline cost per MW is that of a very large pipe; a separate 100 MW pipe would cost far more, which is why the network fee case is the more realistic one. Compression, cavern cushion gas, connection pipes, land limits, offshore wind and balancing markets are left out. The assumed wind yields matter: with equal wind and caverns in both regions there would be no reason to transport hydrogen.
 \section{Conclusion}
@@ -86,10 +90,19 @@ All code, input data and results are in the repository named above under the MIT
 \bibitem{techdata} PyPSA technology-data. Compilation of techno-economic assumptions, file costs\_2030.csv; original sources (mainly the Danish Energy Agency) are named per value. Accessed 27.12.2026. [Online]. Available: \url{https://github.com/PyPSA/technology-data}
 \bibitem{bnetza} Bundesnetzagentur (14.07.2025). Bundesnetzagentur legt Hochlaufentgelt für das Wasserstoff-Kernnetz fest. Press release. [Online]. Available: \url{https://www.bundesnetzagentur.de/1065986}
 \bibitem{ise} Kost, C. et al. (2024). Stromgestehungskosten Erneuerbare Energien. Fraunhofer ISE. [Online]. Available: \url{https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/DE2024_ISE_Studie_Stromgestehungskosten_Erneuerbare_Energien.pdf}
+\bibitem{mehrotra} S. Mehrotra, ``On the Implementation of a Primal-Dual Interior Point Method,'' \textit{SIAM Journal on Optimization}, vol. 2, pp. 575--601, 1992, doi: \href{https://doi.org/10.1137/0802028}{\nolinkurl{10.1137/0802028}}.
 \end{thebibliography}
 \clearpage\onecolumn\appendices
 \section{MATLAB Code}
+\subsection{Main model}
 \lstinputlisting[language=Matlab]{../matlab/model.m}
+\subsection{Further study}
+\lstinputlisting[language=Matlab]{../matlab/explore.m}
+\subsection{Linear programming solver}
+\lstinputlisting[language=Matlab]{../matlab/lp_ipm.m}
 \section{GAMS Code}
+\subsection{Main model}
 \lstinputlisting{../gams/model.gms}
+\subsection{Further study}
+\lstinputlisting{../gams/explore.gms}
 \end{document}
