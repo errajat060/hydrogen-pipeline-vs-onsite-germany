@@ -133,6 +133,12 @@ See the section *Limitations* in the paper.
 - [Which metal hydride pair compresses hydrogen best with low-grade heat?](https://github.com/errajat060/metal-hydride-compressor-screening)
 - [What is a flexible electrolyzer worth on the German electricity market of 2025?](https://github.com/errajat060/electrolyzer-day-ahead-market-2025)
 
+## How to cite
+
+R. Kumar, "Pipeline or on-site electrolysis? Hydrogen for a 100 MW consumer in south-west Germany," 2026. [Online]. Available: https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany
+
+Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
+
 ## Licence
 
 Code, text and figures: [MIT](LICENSE). Data in `data/`: Bundesnetzagentur, SMARD.de, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
