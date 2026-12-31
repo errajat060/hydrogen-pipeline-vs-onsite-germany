@@ -8,6 +8,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-pipeline-vs-onsite-germany)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**Read this study on one page:** [English](https://errajat060.github.io/hydrogen-pipeline-vs-onsite-germany/) · [Deutsch](https://errajat060.github.io/hydrogen-pipeline-vs-onsite-germany/de/) · [Italiano](https://errajat060.github.io/hydrogen-pipeline-vs-onsite-germany/it/). The page can also read itself aloud.
+
 **A real project on this topic:** [the German hydrogen core grid](https://errajat060.github.io/energy-modelling-projects/hub/#case-core-grid). It belongs to other companies. My case study has the published facts, sources and one calculation.
 
 **Solver check:** on 31 December 2026 I solved `gams/model.gms` again with CPLEX, HiGHS, CBC, SoPlex, CONOPT and IPOPT. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)

@@ -1,0 +1,374 @@
+{
+ "# % (LHV), # years": [
+  "# % (Heizwert), # Jahre",
+  "# % (potere calorifico inferiore), # anni"
+ ],
+ "# EUR/(MW km)": [
+  "=",
+  "="
+ ],
+ "# EUR/(kWh/h) a year, for entry and for exit": [
+  "# EUR/(kWh/h) pro Jahr, je für Ein- und Ausspeisung",
+  "# EUR/(kWh/h) all'anno, per entrata e per uscita"
+ ],
+ "# EUR/(kWh/h) for #, adds less than # EUR/kg, not used here": [
+  "# EUR/(kWh/h) für #, weniger als # EUR/kg mehr, hier nicht benutzt",
+  "# EUR/(kWh/h) per il #, meno di # EUR/kg in più, non usata qui"
+ ],
+ "# EUR/kW": [
+  "=",
+  "="
+ ],
+ "# EUR/kW, # years": [
+  "# EUR/kW, # Jahre",
+  "# EUR/kW, # anni"
+ ],
+ "# EUR/kWh and # EUR/kW": [
+  "# EUR/kWh und # EUR/kW",
+  "# EUR/kWh e # EUR/kW"
+ ],
+ "# EUR/kWh, # years": [
+  "# EUR/kWh, # Jahre",
+  "# EUR/kWh, # anni"
+ ],
+ "# EUR/kg through the pipeline, # on site": [
+  "# EUR/kg durch die Leitung, # vor Ort",
+  "# EUR/kg con il gasdotto, # sul posto"
+ ],
+ "# km": [
+  "=",
+  "="
+ ],
+ "# north-east, # south-west": [
+  "# im Nordosten, # im Südwesten",
+  "# nord-est, # sud-ovest"
+ ],
+ ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. Reading time: about three minutes.": [
+  ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Lesezeit: etwa drei Minuten.",
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Tempo di lettura: circa tre minuti."
+ ],
+ "A computer builds both systems for the weather of # with wind and solar power only and pays every part. The pipeline case includes the network fee for entry and exit. The two bars in the middle show what would help the factory most.": [
+  "Ein Programm baut beide Systeme für das Wetter von # nur mit Wind- und Solarstrom und bezahlt jedes Teil. Der Fall mit Leitung enthält das Netzentgelt für Ein- und Ausspeisung. Die zwei Balken in der Mitte zeigen, was der Fabrik am meisten helfen würde.",
+  "Un programma costruisce i due sistemi per il meteo del # solo con vento e sole e paga ogni parte. Il caso con gasdotto include la tariffa di rete per entrata e uscita. Le due barre in mezzo mostrano che cosa aiuterebbe di più la fabbrica."
+ ],
+ "A factory in south-west Germany needs hydrogen all year. It can make the hydrogen next door, where there is less wind, or have it made in the windy north-east and sent through a pipeline.": [
+  "Eine Fabrik in Südwestdeutschland braucht das ganze Jahr Wasserstoff. Sie kann ihn nebenan machen, wo weniger Wind weht, oder im windigen Nordosten machen lassen und durch eine Leitung bekommen.",
+  "Una fabbrica nel sud-ovest della Germania ha bisogno di idrogeno tutto l'anno. Può produrlo accanto, dove c'è meno vento, oppure farlo produrre nel ventoso nord-est e riceverlo da un gasdotto."
+ ],
+ "All projects and case studies": [
+  "Alle Projekte und Fallstudien",
+  "Tutti i progetti e casi di studio"
+ ],
+ "All references": [
+  "Alle Quellen",
+  "Tutte le fonti"
+ ],
+ "All results in #D": [
+  "Alle Ergebnisse in #D",
+  "Tutti i risultati in #D"
+ ],
+ "Battery": [
+  "Batterie",
+  "Batteria"
+ ],
+ "Bundesnetzagentur (#)": [
+  "=",
+  "="
+ ],
+ "Bundesnetzagentur, SMARD.de, CC BY #": [
+  "Bundesnetzagentur, SMARD.de, CC BY §",
+  "Bundesnetzagentur, SMARD.de, CC BY §"
+ ],
+ "By": [
+  "Von",
+  "Di"
+ ],
+ "Change the distance and the price of the electrolyzer (small model, own pipeline).": [
+  "Ändern Sie die Entfernung und den Preis des Elektrolyseurs (kleines Modell, eigene Leitung).",
+  "Cambiate la distanza e il prezzo dell'elettrolizzatore (modello piccolo, gasdotto proprio)."
+ ],
+ "Charts": [
+  "Kurven",
+  "Grafici"
+ ],
+ "Code": [
+  "Code",
+  "Codice"
+ ],
+ "Cost": [
+  "Kosten",
+  "Costo"
+ ],
+ "Day of the year": [
+  "Tag des Jahres",
+  "Giorno dell'anno"
+ ],
+ "EUR per kg": [
+  "EUR pro kg",
+  "EUR per kg"
+ ],
+ "EUR per kg of hydrogen": [
+  "EUR pro kg Wasserstoff",
+  "EUR per kg di idrogeno"
+ ],
+ "EUR/kW": [
+  "=",
+  "="
+ ],
+ "Electrolyzer efficiency and lifetime": [
+  "Wirkungsgrad und Lebensdauer des Elektrolyseurs",
+  "Rendimento e durata dell'elettrolizzatore"
+ ],
+ "Electrolyzer price": [
+  "Preis des Elektrolyseurs",
+  "Prezzo dell'elettrolizzatore"
+ ],
+ "Even a long pipeline stays cheaper": [
+  "Auch eine lange Leitung bleibt billiger",
+  "Anche un gasdotto lungo resta più economico"
+ ],
+ "Every combination of the two sliders in one picture. Drag to turn it. The orange point shows your choice.": [
+  "Alle Kombinationen der beiden Regler in einem Bild. Zum Drehen ziehen. Der orange Punkt zeigt Ihre Wahl.",
+  "Tutte le combinazioni dei due cursori in un'immagine. Trascinate per ruotarla. Il punto arancione mostra la vostra scelta."
+ ],
+ "Good to know": [
+  "Hinweise",
+  "Note"
+ ],
+ "Guess first: what makes hydrogen from next door so expensive: weaker wind, or something else?": [
+  "Raten Sie zuerst: Was macht Wasserstoff von nebenan so teuer: der schwächere Wind oder etwas anderes?",
+  "Provate a indovinare: che cosa rende così caro l'idrogeno prodotto accanto: il vento più debole o altro?"
+ ],
+ "Hourly power price of #": [
+  "Stündlicher Strompreis #",
+  "Prezzo orario dell'elettricità del #"
+ ],
+ "Hourly wind and solar output of #": [
+  "Stündliche Wind- und Solarerzeugung #",
+  "Produzione oraria eolica e solare del #"
+ ],
+ "Hydrogen has to wait for weeks": [
+  "Wasserstoff muss wochenlang warten",
+  "L'idrogeno deve aspettare settimane"
+ ],
+ "Input": [
+  "Eingabe",
+  "Dato"
+ ],
+ "Input values and where they come from": [
+  "Eingabewerte und ihre Quellen",
+  "Dati di ingresso e fonti"
+ ],
+ "Interest rate": [
+  "Zinssatz",
+  "Tasso di interesse"
+ ],
+ "Length of the pipeline": [
+  "Länge der Leitung",
+  "Lunghezza del gasdotto"
+ ],
+ "Length of the pipeline, km": [
+  "Länge der Leitung, km",
+  "Lunghezza del gasdotto, km"
+ ],
+ "Lesson with code": [
+  "Lektion mit Code (Englisch)",
+  "Lezione con codice (inglese)"
+ ],
+ "LinkedIn": [
+  "=",
+  "="
+ ],
+ "Make hydrogen next door or send it through a pipeline?": [
+  "Wasserstoff nebenan machen oder durch eine Leitung schicken?",
+  "Produrre l'idrogeno accanto o mandarlo in un gasdotto?"
+ ],
+ "Mostly storage. With salt caverns on site the cost would fall from # to # EUR/kg.": [
+  "Vor allem der Speicher. Mit Salzkavernen vor Ort würden die Kosten von # auf # EUR/kg fallen.",
+  "Soprattutto lo stoccaggio. Con caverne saline sul posto il costo scenderebbe da # a # EUR/kg."
+ ],
+ "Network fee": [
+  "Netzentgelt",
+  "Tariffa di rete"
+ ],
+ "Newer network fee": [
+  "Neueres Netzentgelt",
+  "Tariffa di rete più recente"
+ ],
+ "North-east, salt cavern": [
+  "Nordosten, Salzkaverne",
+  "Nord-est, caverna salina"
+ ],
+ "ONTRAS": [
+  "=",
+  "="
+ ],
+ "On site": [
+  "Vor Ort",
+  "Sul posto"
+ ],
+ "On site, better wind": [
+  "Vor Ort, besserer Wind",
+  "Sul posto, vento migliore"
+ ],
+ "On site, caverns": [
+  "Vor Ort, Kavernen",
+  "Sul posto, caverne"
+ ],
+ "On site, steel tanks": [
+  "Vor Ort, Stahltanks",
+  "Sul posto, serbatoi di acciaio"
+ ],
+ "On site, tanks": [
+  "Vor Ort, Tanks",
+  "Sul posto, serbatoi"
+ ],
+ "One weather year, one customer and a program that knows the weather in advance make all cases look cheaper than they would be. The assumed wind yields matter. Compression, connection pipes, land limits and offshore wind are not included.": [
+  "Ein Wetterjahr, ein Kunde und ein Programm, das das Wetter vorher kennt, lassen alle Fälle billiger aussehen, als sie wären. Die angenommenen Winderträge sind wichtig. Verdichtung, Anschlussleitungen, Flächengrenzen und Wind auf See fehlen.",
+  "Un solo anno meteo, un solo cliente e un programma che conosce il meteo in anticipo fanno sembrare tutti i casi più economici del reale. Le rese eoliche ipotizzate contano. Mancano compressione, tubi di collegamento, limiti di suolo ed eolico in mare."
+ ],
+ "Onshore wind": [
+  "Wind an Land",
+  "Eolico a terra"
+ ],
+ "Paper": [
+  "Arbeitspapier (Englisch)",
+  "Articolo (inglese)"
+ ],
+ "Parts of this page": [
+  "Teile dieser Seite",
+  "Parti di questa pagina"
+ ],
+ "Pipeline": [
+  "Leitung",
+  "Gasdotto"
+ ],
+ "Pipeline with fee": [
+  "Leitung mit Entgelt",
+  "Gasdotto con tariffa"
+ ],
+ "Play again": [
+  "Noch einmal",
+  "Ripeti"
+ ],
+ "Prices": [
+  "Preise",
+  "Prezzi"
+ ],
+ "Programs": [
+  "Programme",
+  "Programmi"
+ ],
+ "PyPSA technology-data, Danish Energy Agency": [
+  "=",
+  "="
+ ],
+ "PyPSA technology-data, European Hydrogen Backbone (#)": [
+  "=",
+  "="
+ ],
+ "PyPSA technology-data, based on Stöckl et al. (#)": [
+  "PyPSA technology-data, nach Stöckl et al. (#)",
+  "PyPSA technology-data, da Stöckl et al. (#)"
+ ],
+ "PyPSA technology-data, private communications and IEA": [
+  "PyPSA technology-data, persönliche Mitteilungen und IEA",
+  "PyPSA technology-data, comunicazioni private e IEA"
+ ],
+ "Rajat Kumar": [
+  "=",
+  "="
+ ],
+ "ResearchGate": [
+  "=",
+  "="
+ ],
+ "Salt cavern": [
+  "Salzkaverne",
+  "Caverna salina"
+ ],
+ "Solar power": [
+  "Solarstrom",
+  "Energia solare"
+ ],
+ "Solar, full-load hours": [
+  "Solar, Volllaststunden",
+  "Solare, ore a pieno carico"
+ ],
+ "Source": [
+  "Quelle",
+  "Fonte"
+ ],
+ "Sources": [
+  "Quellen",
+  "Fonti"
+ ],
+ "Steel tank": [
+  "Stahltank",
+  "Serbatoio di acciaio"
+ ],
+ "Stored hydrogen, GWh": [
+  "Gespeicherter Wasserstoff, GWh",
+  "Idrogeno immagazzinato, GWh"
+ ],
+ "Text, figures and code: MIT licence.": [
+  "Text, Bilder und Code: MIT-Lizenz.",
+  "Testo, figure e codice: licenza MIT."
+ ],
+ "The pipeline wins: # instead of # EUR/kg": [
+  "Die Leitung gewinnt: # statt # EUR/kg",
+  "Vince il gasdotto: # invece di # EUR/kg"
+ ],
+ "The store fills when the wind blows and empties in calm weeks. Both systems need about # GWh. In a salt cavern that is cheap. In steel tanks one kilowatt-hour of storage costs # times as much to build.": [
+  "Der Speicher füllt sich bei Wind und leert sich in windstillen Wochen. Beide Systeme brauchen etwa # GWh. In einer Salzkaverne ist das billig. In Stahltanks kostet der Bau pro Kilowattstunde #-mal so viel.",
+  "Il deposito si riempie quando c'è vento e si svuota nelle settimane calme. Entrambi i sistemi richiedono circa # GWh. In una caverna salina costa poco. In serbatoi di acciaio costruire un kilowattora di stoccaggio costa # volte tanto."
+ ],
+ "This chapter and the sliders use a small version of the model with five-day steps. It gives lower costs than the paper, so read the shape of the curve and not the exact number. The pipe cost is that of a very large shared pipe. A small pipe for one factory would cost far more.": [
+  "Dieses Kapitel und die Regler nutzen eine kleine Version des Modells mit Schritten von fünf Tagen. Sie ergibt niedrigere Kosten als das Arbeitspapier. Achten Sie also auf die Form der Kurve, nicht auf die genaue Zahl. Die Leitungskosten gelten für eine sehr große, gemeinsam genutzte Leitung. Eine kleine Leitung für eine Fabrik wäre viel teurer.",
+  "Questo capitolo e i cursori usano una versione piccola del modello con passi di cinque giorni. Dà costi più bassi dell'articolo, quindi guardate la forma della curva e non il numero esatto. Il costo del tubo è quello di un grande gasdotto condiviso. Un tubo piccolo per una sola fabbrica costerebbe molto di più."
+ ],
+ "This is an independent working paper. It is not peer reviewed and not a publication of the university.": [
+  "Dies ist ein eigenständiges Arbeitspapier. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität.",
+  "Questo è un documento di lavoro indipendente. Non ha avuto una revisione tra pari e non è una pubblicazione dell'università."
+ ],
+ "Try it": [
+  "Testen",
+  "Provate"
+ ],
+ "Try it yourself": [
+  "Probieren Sie es aus",
+  "Provate voi"
+ ],
+ "Turn once": [
+  "Einmal drehen",
+  "Ruota una volta"
+ ],
+ "Value": [
+  "Wert",
+  "Valore"
+ ],
+ "What the model leaves out": [
+  "Was im Modell fehlt",
+  "Che cosa manca nel modello"
+ ],
+ "Wind, full-load hours": [
+  "Wind, Volllaststunden",
+  "Vento, ore a pieno carico"
+ ],
+ "control areas of #Hertz and TransnetBW": [
+  "Regelzonen von #Hertz und TransnetBW",
+  "aree di controllo di #Hertz e TransnetBW"
+ ],
+ "for the cases with grid power": [
+  "für die Fälle mit Netzstrom",
+  "per i casi con elettricità di rete"
+ ],
+ "km": [
+  "=",
+  "="
+ ],
+ "own assumption": [
+  "eigene Annahme",
+  "ipotesi propria"
+ ]
+}
