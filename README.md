@@ -6,7 +6,11 @@
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-pipeline-vs-onsite-germany"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/hydrogen-pipeline-vs-onsite-germany.svg" width="560" alt="Moving drawing. Route one: make hydrogen in the north-east and send it by pipeline. Route two: make it next to the user. That needs a lot of storage. With wind and solar power only: 5.49 by pipeline, 9.40 EUR/kg on site."></a>
 
-**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-pipeline-vs-onsite-germany)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-pipeline-vs-onsite-germany)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
+
+**A real project on this topic:** [the German hydrogen core grid](https://errajat060.github.io/energy-modelling-projects/hub/#case-core-grid). It belongs to other companies. My case study has the published facts, sources and one calculation.
+
+**Solver check:** on 31 December 2026 I solved `gams/model.gms` again with CPLEX, HiGHS, CBC, SoPlex, CONOPT and IPOPT. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)
 
 [![Tests](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
