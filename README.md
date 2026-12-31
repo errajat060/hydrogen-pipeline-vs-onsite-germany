@@ -4,6 +4,10 @@
 
 **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [Website](https://errajat060.github.io/energy-modelling-projects/) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
+<a href="https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-pipeline-vs-onsite-germany"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/hydrogen-pipeline-vs-onsite-germany.svg" width="560" alt="Moving drawing. Route one: make hydrogen in the north-east and send it by pipeline. Route two: make it next to the user. That needs a lot of storage. With wind and solar power only: 5.49 by pipeline, 9.40 EUR/kg on site."></a>
+
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-hydrogen-pipeline-vs-onsite-germany)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+
 [![Tests](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/hydrogen-pipeline-vs-onsite-germany/)
