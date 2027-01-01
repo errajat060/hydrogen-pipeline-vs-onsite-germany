@@ -97,7 +97,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | On-site plan, five-day steps, EUR/kg | 8.4898 | 8.4898 | 8.4898 |  |
 | Pipeline plan, three-hour steps, EUR/kg | 5.34 | 5.34 |  | 5.34 |
 
-An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, GitHub runs them on Linux and Windows, and I ran them on a Mac.
+An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, and GitHub runs them on Linux and Windows.
 
 ## Knowledge used in this project
 
